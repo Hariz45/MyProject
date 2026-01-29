@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#head-container {
+    background: #4f46e5;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    cursor: pointer;
+    font-size: 15px;
+}
+
+nav ul li:hover {
+    text-decoration: underline;
+}
+
+
+#head-container + div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #1c0202;
+}
+
+p {
+    font-size: 18px;
+    color: #1c0202;
+    margin-bottom: 20px;
+}
+
+
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #38afca;
+}
+
+
+footer {
+    background: #4f46e5;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.hero {
+    flex: 1;
+    width: 100%;
+
+    background-image: url("./top-view-desk-concept-with-copy-space2.jpg");
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;  
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: white;
+}
